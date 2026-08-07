@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Flixora — Watch anywhere. Cancel anytime.",
-  description: "A Netflix-inspired streaming landing page built with Next.js and Tailwind CSS.",
+  title: "Cinewave — Stream your next favorite story.",
+  description: "A dark-themed streaming service landing page built with Next.js and Tailwind CSS.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
