@@ -24,7 +24,7 @@ export default function Navbar() {
       <div className="flex items-center gap-8">
         {/* Logo placeholder */}
         <a href="#" className="select-none text-2xl font-black tracking-wide text-red-600 sm:text-3xl">
-          FLIXORA
+          CINEWAVE
         </a>
 
         <ul className="hidden items-center gap-4 text-sm font-medium text-gray-200 md:flex">
